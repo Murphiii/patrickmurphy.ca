@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patrick Murphy | Data Analytics Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>Patrick Murphy</h1>
+                <p class="tagline">Data Analytics | Power BI | Python | R</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transformez vos données en insights</h1>
+            <p class="hero-subtitle">Spécialisé en Power BI, Python et R pour vos analyses de données</p>
+            <div class="hero-buttons">
+                <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                <a href="#contact" class="btn btn-secondary">Me contacter</a>
+            </div>
+        </div>
+        <div class="hero-chart">
+            <svg viewBox="0 0 400 300" class="chart-animation">
+                <rect x="50" y="150" width="40" height="100" fill="#00A8E8" class="bar-1"/>
+                <rect x="120" y="100" width="40" height="150" fill="#00C9FF" class="bar-2"/>
+                <rect x="190" y="80" width="40" height="170" fill="#00E5FF" class="bar-3"/>
+                <rect x="260" y="120" width="40" height="130" fill="#00A8E8" class="bar-4"/>
+                <line x1="30" y1="250" x2="330" y2="250" stroke="#333" stroke-width="2"/>
+                <line x1="30" y1="30" x2="30" y2="250" stroke="#333" stroke-width="2"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Projets Section -->
+    <section id="projets" class="projets">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showTab('powerbi')">
+                    <i class="fas fa-chart-line"></i> Power BI
+                </button>
+                <button class="tab-btn" onclick="showTab('python')">
+                    <i class="fab fa-python"></i> Python
+                </button>
+                <button class="tab-btn" onclick="showTab('r')">
+                    <i class="fas fa-r"></i> R
+                </button>
+            </div>
+
+            <!-- Power BI Projects -->
+            <div id="powerbi" class="tab-content active">
+                <div class="projets-grid">
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Tableau de Bord Ventes</h3>
+                            <p>Dashboard interactif analysant les tendances de ventes par région, produit et période. Visualisations dynamiques avec filtres en temps réel.</p>
+                            <div class="tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">Ventes</span>
+                                <span class="tag">DAX</span>
+                            </div>
+                            <a href="#" class="btn-link">Voir le projet →</a>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Analyse RH & Performance</h3>
+                            <p>Suivi des KPIs RH, turnover, productivité et satisfaction des employés. Métriques détaillées par département et évolution temporelle.</p>
+                            <div class="tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">RH</span>
+                                <span class="tag">KPI</span>
+                            </div>
+                            <a href="#" class="btn-link">Voir le projet →</a>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <i class="fas fa-chart-area"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Suivi Financier</h3>
+                            <p>Dashboard complet de gestion financière avec analyses budgétaires, dépenses par catégorie et prévisions mensuelle.</p>
+                            <div class="tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag">Finance</span>
+                                <span class="tag">Budget</span>
+                            </div>
+                            <a href="#" class="btn-link">Voir le projet →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Python Projects -->
+            <div id="python" class="tab-content">
+                <div class="projets-grid">
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Web Scraping & Analyse</h3>
+                            <p>Script Python pour extraire et analyser des données web. Pandas pour manipulation, Matplotlib pour visualisation.</p>
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Web Scraping</span>
+                                <span class="tag">Pandas</span>
+                            </div>
+                            <a href="https://github.com" target="_blank" class="btn-link">Voir sur GitHub →</a>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Machine Learning Prediction</h3>
+                            <p>Modèle prédictif avec scikit-learn. Nettoyage données, feature engineering et évaluation de performance.</p>
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">ML</span>
+                                <span class="tag">scikit-learn</span>
+                            </div>
+                            <a href="https://github.com" target="_blank" class="btn-link">Voir sur GitHub →</a>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Analyse Statistique Avancée</h3>
+                            <p>Analyses statistiques complètes avec scipy et statsmodels. Tests d'hypothèses et corrélations détaillées.</p>
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Stats</span>
+                                <span class="tag">Scipy</span>
+                            </div>
+                            <a href="https://github.com" target="_blank" class="btn-link">Voir sur GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- R Projects -->
+            <div id="r" class="tab-content">
+                <div class="projets-grid">
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Visualisations ggplot2</h3>
+                            <p>Graphiques professionnels et interactifs avec ggplot2 et plotly. Analyses exploratoires complètes de datasets complexes.</p>
+                            <div class="tags">
+                                <span class="tag">R</span>
+                                <span class="tag">ggplot2</span>
+                                <span class="tag">Visualisation</span>
+                            </div>
+                            <a href="https://github.com" target="_blank" class="btn-link">Voir sur GitHub →</a>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Modélisation Statistique</h3>
+                            <p>Régression linéaire, GLM et modèles mixtes. Validation et diagnostic complets avec R base et packages spécialisés.</p>
+                            <div class="tags">
+                                <span class="tag">R</span>
+                                <span class="tag">Stats</span>
+                                <span class="tag">Modélisation</span>
+                            </div>
+                            <a href="https://github.com" target="_blank" class="btn-link">Voir sur GitHub →</a>
+                        </div>
+                    </div>
+
+                    <div class="projet-card">
+                        <div class="projet-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="projet-info">
+                            <h3>Rapports Automatisés</h3>
+                            <p>Rapports dynamiques avec R Markdown et Shiny. Automatisation complète d'analyses périodiques avec visualisations interactives.</p>
+                            <div class="tags">
+                                <span class="tag">R</span>
+                                <span class="tag">R Markdown</span>
+                                <span class="tag">Shiny</span>
+                            </div>
+                            <a href="https://github.com" target="_blank" class="btn-link">Voir sur GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences Section -->
+    <section class="competences">
+        <div class="container">
+            <h2 class="section-title">Compétences</h2>
+            <div class="competences-grid">
+                <div class="competence-item">
+                    <div class="icon-circle" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Power BI</h3>
+                    <p>Dashboards interactifs, DAX avancé, modélisation de données</p>
+                </div>
+                <div class="competence-item">
+                    <div class="icon-circle" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Pandas, NumPy, Matplotlib, scikit-learn, Machine Learning</p>
+                </div>
+                <div class="competence-item">
+                    <div class="icon-circle" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-r"></i>
+                    </div>
+                    <h3>R</h3>
+                    <p>ggplot2, dplyr, tidyverse, R Markdown, Shiny</p>
+                </div>
+                <div class="competence-item">
+                    <div class="icon-circle" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SQL</h3>
+                    <p>Requêtes complexes, optimisation, ETL</p>
+                </div>
+                <div class="competence-item">
+                    <div class="icon-circle" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Analyse de Données</h3>
+                    <p>EDA, statistiques, visualisation, insights</p>
+                </div>
+                <div class="competence-item">
+                    <div class="icon-circle" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Outils</h3>
+                    <p>Excel avancé, Git, Jupyter, RStudio, VS Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="cv-section">
+        <div class="container">
+            <h2 class="section-title">Expérience & Formations</h2>
+            
+            <div class="cv-content">
+                <div class="cv-column">
+                    <h3 class="cv-subtitle"><i class="fas fa-briefcase"></i> Expérience Professionnelle</h3>
+                    
+                    <div class="cv-item">
+                        <div class="cv-header">
+                            <h4>Data Analyst</h4>
+                            <span class="cv-date">2022 - Présent</span>
+                        </div>
+                        <p class="cv-company">Entreprise XYZ</p>
+                        <p>Développement et maintenance de dashboards Power BI. Analyses de données, scripts Python pour ETL, rapports mensuels.</p>
+                    </div>
+
+                    <div class="cv-item">
+                        <div class="cv-header">
+                            <h4>Analyste de Données Junior</h4>
+                            <span class="cv-date">2020 - 2022</span>
+                        </div>
+                        <p class="cv-company">Entreprise ABC</p>
+                        <p>Préparation et nettoyage de données, création de rapports Excel, support analyses statistiques.</p>
+                    </div>
+                </div>
+
+                <div class="cv-column">
+                    <h3 class="cv-subtitle"><i class="fas fa-graduation-cap"></i> Formations</h3>
+                    
+                    <div class="cv-item">
+                        <div class="cv-header">
+                            <h4>Certificat Data Analytics</h4>
+                            <span class="cv-date">2020</span>
+                        </div>
+                        <p class="cv-company">École/Plateforme</p>
+                        <p>Spécialisé en Power BI, Python et analyse de données avancée.</p>
+                    </div>
+
+                    <div class="cv-item">
+                        <div class="cv-header">
+                            <h4>Baccalauréat en Statistiques</h4>
+                            <span class="cv-date">2018</span>
+                        </div>
+                        <p class="cv-company">Université XYZ</p>
+                        <p>Formation complète en statistiques, probabilités et analyse de données.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Me Contacter</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:votre.email@example.com">votre.email@example.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Canada</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/Murphiii" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/votre-profil" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://twitter.com/votre-profil" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Patrick Murphy. Tous droits réservés. | Data Analytics Portfolio</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
